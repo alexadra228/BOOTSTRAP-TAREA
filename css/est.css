@@ -1,0 +1,38 @@
+body{
+            background: #f8f9fa;
+        }
+.navbar{
+            background: #dc3545;
+        }
+.hero{
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('../img/ind2.jpg');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 100px 20px;
+            text-align: center;
+        }
+.hero h1{
+        font-size: 3rem;
+    }
+.carousel img{
+        height: 400px;
+        object-fit: cover;
+        border-radius: 15px;
+    }
+.card{
+        border-radius: 15px;
+        transition: 0.3s;
+    }
+.card:hover{
+        transform: translateY(-8px);
+        box-shadow: 0px 10px 25px rgba(0,0,0,0.2);
+    }
+.frase{
+        background: white;
+        padding: 40px;
+        border-radius: 15px;
+        box-shadow: 0px 5px 20px rgba(0,0,0,0.1);
+        text-align: center;
+    }
+    

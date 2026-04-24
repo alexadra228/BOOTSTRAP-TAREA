@@ -1,0 +1,159 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4, #fbc2eb);
+}
+
+/* NAVBAR */
+.navbar {
+    background: linear-gradient(to right, #ff416c, #ff4b2b);
+}
+
+/* HERO */
+.hero {
+    background: linear-gradient(135deg, #ff758c, #ff7eb3);
+    color: white;
+    padding: 100px 20px;
+    border-radius: 0 0 50px 50px;
+    text-align: center;
+}
+.section-box {
+    background: white;
+    border-radius: 25px;
+    padding: 40px;
+    margin-top: 50px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+.card {
+    border: none;
+    border-radius: 20px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.card img {
+    height: 250px;
+    object-fit: cover;
+}
+
+.card:hover {
+    transform: translateY(-12px) scale(1.02);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.25);
+}
+.btn-custom {
+    background: linear-gradient(to right, #ff416c, #ff4b2b);
+    color: white;
+    border-radius: 30px;
+    padding: 10px 25px;
+}
+
+h2 {
+    font-weight: bold;
+    color: #ff416c;
+}
+
+footer {
+    background: #111;
+    color: white;
+}
+
+h2 {
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+.list-group-item:hover {
+    background-color: #f8f9fa;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.card {
+    border-radius: 15px;
+}
+.navbar {
+  background: linear-gradient(90deg, #e63946, #c1121f);
+}
+.hero {
+  background: linear-gradient(rgba(215, 130, 218, 0.6), rgba(215, 130, 218, 0.6)),
+              url('../img/fondo.jpg');
+  background-size: cover;
+  background-position: center;
+  color: white;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.hero h1 {
+  font-size: 40px;
+}
+
+.hero p {
+  max-width: 600px;
+  margin: auto;
+  font-size: 16px;
+}
+.personaje-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 15px;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(202, 98, 171, 0.2);
+  transition: 0.4s;
+}
+
+.personaje-card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  transition: 0.4s;
+}
+.personaje-card:hover img {
+  transform: scale(1.1);
+}
+.personaje-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(transparent, rgba(0,0,0,0.85));
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 20px;
+  opacity: 0;
+  transition: 0.4s;
+}
+.personaje-card:hover .personaje-overlay {
+  opacity: 1;
+}
+
+.personaje-overlay h5 {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.personaje-overlay p {
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.personaje-card:hover {
+  transform: translateY(-10px);
+}
+
+footer {
+  background: #111;
+  color: white;
+}

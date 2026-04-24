@@ -1,0 +1,27 @@
+    body{
+        background: linear-gradient(to right, #f8f9fa, #e9ecef);
+    }
+
+    .contact-box{
+        background: white;
+        border-radius: 15px;
+        padding: 30px;
+        box-shadow: 0px 5px 20px rgba(0,0,0,0.1);
+    }
+
+    .info-box{
+        background: #dc3545;
+        color: white;
+        border-radius: 15px;
+        padding: 30px;
+        height: 100%;
+    }
+
+    .btn-custom{
+        background: #dc3545;
+        border: none;
+    }
+
+    .btn-custom:hover{
+        background: #bb2d3b;
+    }
